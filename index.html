@@ -1,194 +1,1021 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>alramadona</title>
-    <!-- UDACITY's portfolio project -->
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" type="text/css" href="main.css">
-    <link rel="stylesheet" type="text/css" href="responsive.css">
-    <link rel="stylesheet" type="text/css" href="final.css">
-  </head>
-  <body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Lia Ramadona, Ph.D. — Climate–Health &amp; Spatiotemporal Epidemiology | UGM</title>
+  <meta name="description" content="Academic and open-research profile of Aditya Lia Ramadona, Ph.D., Lecturer and Researcher at HBES, FK-KMK Universitas Gadjah Mada. Research on climate–health early warning systems, spatiotemporal epidemiology, and health data science.">
+  <meta name="author" content="Aditya Lia Ramadona, Ph.D.">
+  <link rel="canonical" href="https://alramadona.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="theme-color" content="#0F2942">
 
-    <header class="header">
-      <div class="header__inner">
-        <img class="header__logo" src="images/city.png" alt="iconic view of a cityscape">
-        <h1 class="header__title">
-          @alramadona
-        </h1>
-        <a id="menu" class="header__menu">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <path d="M2 6h20v3H2zm0 5h20v3H2zm0 5h20v3H2z"/>
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alramadona.github.io/">
+  <meta property="og:title" content="Aditya Lia Ramadona, Ph.D. — Climate–Health &amp; Spatiotemporal Epidemiology">
+  <meta property="og:description" content="Lecturer &amp; Researcher at Dept. of Health Behaviour, Environment, and Social Medicine (HBES), FK-KMK Universitas Gadjah Mada. Climate–health early warning systems, spatiotemporal modeling, and health data science.">
+  <meta property="og:site_name" content="Aditya Lia Ramadona, Ph.D.">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@alramadona">
+  <meta name="twitter:creator" content="@alramadona">
+  <meta name="twitter:title" content="Aditya Lia Ramadona, Ph.D. — Climate–Health &amp; Spatiotemporal Epidemiology">
+  <meta name="twitter:description" content="Lecturer &amp; Researcher at HBES, FK-KMK Universitas Gadjah Mada. Climate–health early warning systems, spatiotemporal modeling, and open health data science.">
+
+  <!-- Schema.org Person JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aditya Lia Ramadona",
+    "honorificSuffix": "Ph.D.",
+    "jobTitle": "Lecturer and Researcher",
+    "url": "https://alramadona.github.io/",
+    "email": "mailto:alramadona@ugm.ac.id",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Department of Health Behaviour, Environment, and Social Medicine (HBES), FK-KMK Universitas Gadjah Mada",
+      "url": "https://hbes.fkkmk.ugm.ac.id/tentang-kami/dosen-dan-staf/aditya-lia-ramadona-phd/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gedung S2 IKM Lt. 3, Jl. Farmako, Sekip Utara",
+        "addressLocality": "Yogyakarta",
+        "postalCode": "55281",
+        "addressCountry": "ID"
+      }
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Umeå University"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universitas Gadjah Mada"
+      }
+    ],
+    "knowsAbout": [
+      "Climate and Health Epidemiology",
+      "Disease Early Warning Systems",
+      "Spatiotemporal Modeling",
+      "Digital Epidemiology",
+      "Health Data Science",
+      "Arbovirus Outbreak Prediction"
+    ],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=ss5GLawAAAAJ&hl=en",
+      "https://orcid.org/0000-0003-0968-988X",
+      "https://acadstaff.ugm.ac.id/alramadona",
+      "https://hbes.fkkmk.ugm.ac.id/tentang-kami/dosen-dan-staf/aditya-lia-ramadona-phd/",
+      "https://sinta.kemdiktisaintek.go.id/authors/profile/6081317",
+      "https://github.com/alramadona",
+      "https://x.com/alramadona"
+    ]
+  }
+  </script>
+
+  <!-- Prevent theme flash before paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("alramadona-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Aditya Lia Ramadona, Ph.D. home">
+        <span class="brand-mark" aria-hidden="true">AR</span>
+        <span class="brand-text">Aditya Lia Ramadona, Ph.D.</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="#research">Research</a>
+        <a class="nav-link" href="#publications">Publications</a>
+        <a class="nav-link" href="#grants-policy">Grants &amp; Policy</a>
+        <a class="nav-link" href="#code-teaching">Code &amp; Teaching</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+          title="Toggle light or dark theme"
+        >
+          <svg data-icon="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
           </svg>
-        </a>
+          <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <nav id="drawer" class="nav">
-      <ul class="nav__list">
-        <li class="nav__item"><a href="#">HOME</a></li>
-        <li class="nav__item"><a href="#">PORTFOLIO</a></li>
-        <li class="nav__item"><a href="#">TRAINING</a></li>
-        <li class="nav__item"><a href="#">CONSULTING</a></li>
-      </ul>
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+    <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+      <a class="mobile-nav-link" href="#research">Research &amp; Background</a>
+      <a class="mobile-nav-link" href="#publications">Selected Publications</a>
+      <a class="mobile-nav-link" href="#grants-policy">Grants, Policy &amp; Talks</a>
+      <a class="mobile-nav-link" href="#code-teaching">Open Code, Books &amp; Teaching</a>
+      <a class="mobile-nav-link" href="#contact">Contact &amp; Profiles</a>
     </nav>
+  </div>
 
-    <main>
-      <section class="content">
-        <section class="hero">
-          <article class="description">
-            <h2>Hear, here!!</h2>
-            <p>You can't start something and have it be perfect right out of the gate (John Sonmez).</p>
+  <main id="main-content">
+    <!-- 1. Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Academic &amp; Open-Research Profile · Yogyakarta, Indonesia</span>
+          <h1 class="hero-title">Aditya Lia Ramadona, Ph.D.</h1>
+          <p class="hero-subtitle">
+            Lecturer &amp; Researcher · Department of Health Behaviour, Environment, and Social Medicine (HBES),
+            Faculty of Medicine, Public Health, and Nursing (FK-KMK), Universitas Gadjah Mada
+          </p>
+          <p class="hero-bio">
+            An interdisciplinary researcher bridging <strong>Physics → Environmental Science → Epidemiology &amp; Public Health</strong>
+            (Ph.D., Umeå University, Sweden). My work develops climate–health early warning systems, spatiotemporal disease models,
+            and reproducible health data pipelines that translate routine surveillance and meteorological evidence into public health policy.
+          </p>
+
+          <div class="stat-chips" aria-label="Academic highlights">
+            <span class="stat-chip"><span class="stat-chip-dot" aria-hidden="true"></span>Ph.D. Umeå University</span>
+            <span class="stat-chip"><span class="stat-chip-dot" aria-hidden="true"></span>23+ Journal Articles</span>
+            <span class="stat-chip"><span class="stat-chip-dot" aria-hidden="true"></span>9 PI Grants</span>
+            <span class="stat-chip"><span class="stat-chip-dot" aria-hidden="true"></span>6 Books</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#publications">Publications</a>
+            <a class="btn btn--secondary" href="#code-teaching">Open Code</a>
+            <a class="btn btn--ghost" href="#contact">Contact</a>
+          </div>
+
+          <div class="profile-links" aria-label="Verified academic profiles">
+            <a class="profile-pill" href="https://scholar.google.com/citations?user=ss5GLawAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a class="profile-pill" href="https://orcid.org/0000-0003-0968-988X" target="_blank" rel="noopener noreferrer">ORCID</a>
+            <a class="profile-pill" href="https://sinta.kemdiktisaintek.go.id/authors/profile/6081317" target="_blank" rel="noopener noreferrer">SINTA</a>
+            <a class="profile-pill" href="https://acadstaff.ugm.ac.id/alramadona" target="_blank" rel="noopener noreferrer">UGM Acadstaff</a>
+            <a class="profile-pill" href="https://github.com/alramadona" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="profile-pill" href="https://x.com/alramadona" target="_blank" rel="noopener noreferrer">X</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="At a glance">
+          <h2 class="hero-card-title">At a Glance</h2>
+          <ul class="hero-meta-list">
+            <li class="hero-meta-item">
+              <span class="hero-meta-label">Interdisciplinary Path</span>
+              <div class="trajectory-steps">
+                <span>Physics</span>
+                <span class="trajectory-arrow" aria-hidden="true">→</span>
+                <span>Environmental Science</span>
+                <span class="trajectory-arrow" aria-hidden="true">→</span>
+                <span>Epidemiology &amp; Public Health</span>
+              </div>
+            </li>
+            <li class="hero-meta-item">
+              <span class="hero-meta-label">Current Affiliation</span>
+              <span class="hero-meta-value">HBES, FK-KMK Universitas Gadjah Mada (2021–present)</span>
+            </li>
+            <li class="hero-meta-item">
+              <span class="hero-meta-label">Active Focus (2026–2027)</span>
+              <span class="hero-meta-value">Climate–Health EWS, Excess Heat Factor (HDSS Sleman), RIBK 2026–2029 &amp; UN/ONS SOSCHI alignment</span>
+            </li>
+            <li class="hero-meta-item">
+              <span class="hero-meta-label">ORCID iD</span>
+              <a class="hero-meta-value" href="https://orcid.org/0000-0003-0968-988X" target="_blank" rel="noopener noreferrer">0000-0003-0968-988X</a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Research Focus & Interdisciplinary Path -->
+    <section id="research" class="section section--tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">01 · Research &amp; Background</span>
+          <h2 class="section-title">Research Focus &amp; Interdisciplinary Path</h2>
+          <p class="section-lead">
+            Combining quantitative foundations in physics and environmental science with epidemiological modeling to strengthen climate-resilient public health systems.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="theme-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Climate–Health &amp; Early Warning Systems</h3>
+            <p class="card-body">
+              Climate-sensitive infectious diseases (dengue and arboviruses), heat–health &amp; Excess Heat Factor (EHF) impacts on cardiometabolic and maternal–child health, climate-resilient healthcare, and UN/UK ONS <strong>SOSCHI</strong> (<code>climatehealth</code>) indicator frameworks.
+            </p>
           </article>
-        </section>
 
-        <section class="news top-news">
-          <h2 class="news__title">Favourite Quotes <a href="#" class="news__more">+ more</a></h2>
-          <ul>
-            <li class="top-news__item">
-              <a href="#">"Committees can criticize, but they cannot create." - Ogilvy on Advertising</a>
-            </li>
-            <li class="top-news__item">
-              <a href="#">"Experience is what you get when you didn't get what you wanted." - Unknown</a>
-            </li>
-            <li class="top-news__item">
-              <a href="#">"The two most important tools an architect has are the eraser in the drawing room and the sledge hammer on the construction site." - Frank Lloyd Wright</a>
-            </li>
-            <li class="top-news__item">
-              <a href="#">"In any area of competence (e.g., education, business, sports or performing arts) achievement is 10% performance and 90% preparation." - Tomas Chamorro-Premuzic</a>
-            </li>
-          </ul>
-        </section>
+          <article class="card">
+            <div class="theme-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Spatiotemporal Modeling &amp; Digital Epidemiology</h3>
+            <p class="card-body">
+              Human mobility proxies, agent-based and metapopulation outbreak modeling, remote sensing/GIS, and real-time disease surveillance analytics for intra-urban and regional epidemic risk prediction.
+            </p>
+          </article>
 
-        <section class="scores">
-          <table class="scores__table">
-            <thead>
-              <tr>
-                <th>date</th>
-                <th class="scores__location">location</th>
-                <th>team</th>
-                <th colspan="2">score</th>
-                <th>team</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>yesterday</td>
-                <td class="scores__location">past</td>
-                <td>me</td>
-                <td>0</td>
-                <td class="winner">1</td>
-                <td class="winner">opponent</td>
-              </tr>
-              <tr>
-                <td>today</td>
-                <td class="scores__location">present</td>
-                <td class="winner">me</td>
-                <td class="winner">1</td>
-                <td>0</td>
-                <td>opponent</td>
-              </tr>
-              <tr>
-                <td>tomorrow</td>
-                <td class="scores__location">future</td>
-                <td class="winner">me</td>
-                <td class="winner">1</td>
-                <td>0</td>
-                <td>opponent</td>
-              </tr>              
-              
-            </tbody>
-          </table>
-        </section>
+          <article class="card">
+            <div class="theme-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="M18 17V9M13 17V5M8 17v-3"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Health Data Science &amp; Policy Translation</h3>
+            <p class="card-body">
+              Routine health data pipelines, national health insurance (JKN) and <strong>HDSS Sleman</strong> longitudinal cohort analytics, and evidence translation aligned with Indonesia's <strong>RIBK 2026–2029</strong> (<em>Perpres RI No. 116/2026</em>, including ISS 30.4 APIKL and ISS 12.7 dengue CFR reduction) and the National Action Plan for Zero Dengue Death.
+            </p>
+          </article>
+        </div>
 
-        <section class="weather">
-          <span class="weather__location">My, Heart</span>
-          <span class="weather__desc">Sunny</span>
-          <span class="weather__today">
-          <img class="weather__today__image" src="images/weather.png" alt="icon of a partially cloudy day"><span class="weather__today__temp">13</span><span class="weather__today__deg">&deg;C</span>
+        <div class="timeline-grid">
+          <div class="card">
+            <h3 class="subhead">Education</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-period">2014 – 2021</span>
+                <p class="timeline-role">Ph.D. in Epidemiology and Public Health</p>
+                <p class="timeline-org">Umeå University, Sweden</p>
+                <p class="timeline-note">
+                  Dissertation: <em>"Spatiotemporal Prediction of Arbovirus Outbreak Risk: The Role of Weather and Population Mobility"</em> (Supervisor: Prof. Joacim Rocklöv).
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2006 – 2008</span>
+                <p class="timeline-role">M.Sc. (S-2) in Environmental Science</p>
+                <p class="timeline-org">Universitas Gadjah Mada, Indonesia</p>
+                <p class="timeline-note">
+                  Thesis: <em>"Evaluasi Pemulihan Lingkungan Permukiman Kota Pasca Gempa Bumi 27 Mei 2006"</em> (Supervisor: Prof. Dr. dr. KRT. Adi Heru Husodo, M.Sc.).
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2000 – 2005</span>
+                <p class="timeline-role">B.Sc. (S-1) in Physics</p>
+                <p class="timeline-org">Universitas Gadjah Mada, Indonesia</p>
+                <p class="timeline-note">
+                  Thesis: <em>"Kinerja Spektrometer Fotoakustik Laser CO2 Konfigurasi Intrakavitas untuk Mendeteksi Gas Hembus Manusia"</em> (Supervisor: Dr. M. Ali Joko Wasono).
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3 class="subhead">Academic Appointments</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-period">2021 – Present</span>
+                <p class="timeline-role">Lecturer &amp; Researcher (Dosen)</p>
+                <p class="timeline-org">Department of Health Behaviour, Environment, and Social Medicine (HBES), FK-KMK Universitas Gadjah Mada</p>
+                <p class="timeline-note">
+                  Teaching postgraduate and undergraduate health data science &amp; geospatial health; leading climate–health and early warning system research.
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2010 – 2020</span>
+                <p class="timeline-role">Researcher</p>
+                <p class="timeline-org">Center for Environmental Studies (PSLH), Universitas Gadjah Mada</p>
+                <p class="timeline-note">
+                  Environmental systems modeling, GIS/remote sensing, and environmental health impact studies.
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2005 – 2009</span>
+                <p class="timeline-role">Researcher</p>
+                <p class="timeline-org">Public Health Study Program (IKM), Universitas Gadjah Mada</p>
+                <p class="timeline-note">
+                  Early-career public health informatics, spatial epidemiology, and environmental health research.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected Publications (2016–2026) -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">02 · Peer-Reviewed Scholarship</span>
+          <h2 class="section-title">Selected Publications (2016–2026)</h2>
+          <p class="section-lead">
+            Nine verified international peer-reviewed journal articles with direct DOIs and one-click citation or BibTeX copy.
+          </p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-group" role="group" aria-label="Filter publications by category">
+            <button class="filter-pill is-active" type="button" data-pub-filter="all" aria-pressed="true">All</button>
+            <button class="filter-pill" type="button" data-pub-filter="first-author" aria-pressed="false">First Author</button>
+            <button class="filter-pill" type="button" data-pub-filter="climate-dengue" aria-pressed="false">Climate &amp; Dengue</button>
+            <button class="filter-pill" type="button" data-pub-filter="covid-mobility" aria-pressed="false">COVID-19 &amp; Mobility</button>
+            <button class="filter-pill" type="button" data-pub-filter="health-systems" aria-pressed="false">Health Systems</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              id="pub-search"
+              class="search-input"
+              type="search"
+              placeholder="Search title, journal, year, DOI..."
+              aria-label="Search publications"
+            >
+          </div>
+        </div>
+
+        <p id="pub-count" class="results-meta" aria-live="polite">Showing 9 of 9 selected international articles</p>
+
+        <div class="pub-list">
+          <!-- Pub 1 (2026) -->
+          <article class="pub-card" data-tags="covid-mobility">
+            <div class="pub-top">
+              <span class="badge badge--year">2026</span>
+              <span class="badge badge--co">Co-Author</span>
+              <span class="badge badge--topic">COVID-19 &amp; Air Quality</span>
+            </div>
+            <h3 class="pub-title">Association of Particulate Matter (PM2.5) with COVID-19 Infection and Mortality in Low-and Middle-income Asian Countries: A Systematic Review and Meta-analysis</h3>
+            <p class="pub-authors">Co-author (<strong>Ramadona AL</strong>)</p>
+            <p class="pub-venue"><em>Journal of Preventive Medicine and Public Health</em>, 59(1):12–24.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.3961/jpmph.25.499" target="_blank" rel="noopener noreferrer">DOI: 10.3961/jpmph.25.499</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Ramadona AL (Co-author). (2026). Association of Particulate Matter (PM2.5) with COVID-19 Infection and Mortality in Low-and Middle-income Asian Countries: A Systematic Review and Meta-analysis. Journal of Preventive Medicine and Public Health, 59(1):12–24. https://doi.org/10.3961/jpmph.25.499"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{ramadona2026pm25covid,&#10;  title={Association of Particulate Matter (PM2.5) with COVID-19 Infection and Mortality in Low-and Middle-income Asian Countries: A Systematic Review and Meta-analysis},&#10;  author={Ramadona, Aditya Lia and others},&#10;  journal={Journal of Preventive Medicine and Public Health},&#10;  volume={59},&#10;  number={1},&#10;  pages={12--24},&#10;  year={2026},&#10;  doi={10.3961/jpmph.25.499}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 2 (2026) -->
+          <article class="pub-card" data-tags="health-systems">
+            <div class="pub-top">
+              <span class="badge badge--year">2026</span>
+              <span class="badge badge--co">Co-Author</span>
+              <span class="badge badge--topic">Health Systems</span>
+            </div>
+            <h3 class="pub-title">Attributes and levels in discrete choice experiments for pharmacy services: A systematic review to inform asthma intervention design</h3>
+            <p class="pub-authors">Co-author (<strong>Ramadona AL</strong>)</p>
+            <p class="pub-venue"><em>Exploratory Research in Clinical and Social Pharmacy</em>, 21:100707.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.1016/j.rcsop.2026.100707" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.rcsop.2026.100707</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Ramadona AL (Co-author). (2026). Attributes and levels in discrete choice experiments for pharmacy services: A systematic review to inform asthma intervention design. Exploratory Research in Clinical and Social Pharmacy, 21:100707. https://doi.org/10.1016/j.rcsop.2026.100707"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{ramadona2026dcepharmacy,&#10;  title={Attributes and levels in discrete choice experiments for pharmacy services: A systematic review to inform asthma intervention design},&#10;  author={Ramadona, Aditya Lia and others},&#10;  journal={Exploratory Research in Clinical and Social Pharmacy},&#10;  volume={21},&#10;  pages={100707},&#10;  year={2026},&#10;  doi={10.1016/j.rcsop.2026.100707}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 3 (2025) -->
+          <article class="pub-card" data-tags="covid-mobility health-systems">
+            <div class="pub-top">
+              <span class="badge badge--year">2025</span>
+              <span class="badge badge--co">Co-Author</span>
+              <span class="badge badge--topic">COVID-19 &amp; Health Systems</span>
+            </div>
+            <h3 class="pub-title">Gotong Royong and COVID-19 Vaccination in Indonesia: Linking Communal Values to Collective Immunity</h3>
+            <p class="pub-authors">Wagner AL, Jacobson M, Mellen RC, Adiratna W, Treleaven E, <strong>Ramadona AL</strong>, Padmawati RS, Prabandari YS</p>
+            <p class="pub-venue"><em>Public Health in Practice</em>, 10:100677.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.1016/j.puhip.2025.100677" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.puhip.2025.100677</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Wagner AL, Jacobson M, Mellen RC, Adiratna W, Treleaven E, Ramadona AL, Padmawati RS, Prabandari YS. (2025). Gotong Royong and COVID-19 Vaccination in Indonesia: Linking Communal Values to Collective Immunity. Public Health in Practice, 10:100677. https://doi.org/10.1016/j.puhip.2025.100677"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{wagner2025gotongroyong,&#10;  title={Gotong Royong and COVID-19 Vaccination in Indonesia: Linking Communal Values to Collective Immunity},&#10;  author={Wagner, Abram L and Jacobson, M and Mellen, RC and Adiratna, W and Treleaven, E and Ramadona, Aditya Lia and Padmawati, Retna Siwi and Prabandari, Yayi Suryo},&#10;  journal={Public Health in Practice},&#10;  volume={10},&#10;  pages={100677},&#10;  year={2025},&#10;  doi={10.1016/j.puhip.2025.100677}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 4 (2023) -->
+          <article class="pub-card" data-tags="first-author climate-dengue">
+            <div class="pub-top">
+              <span class="badge badge--year">2023</span>
+              <span class="badge badge--first">First Author</span>
+              <span class="badge badge--topic">Climate &amp; Dengue</span>
+            </div>
+            <h3 class="pub-title">Predicting the dengue cluster outbreak dynamics in Yogyakarta, Indonesia: a modelling study</h3>
+            <p class="pub-authors"><strong>Ramadona AL</strong>, Tozan Y, Wallin J, Lazuardi L, et al.</p>
+            <p class="pub-venue"><em>The Lancet Regional Health – Southeast Asia</em>, 15:100209.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.1016/j.lansea.2023.100209" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.lansea.2023.100209</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Ramadona AL, Tozan Y, Wallin J, Lazuardi L, et al. (2023). Predicting the dengue cluster outbreak dynamics in Yogyakarta, Indonesia: a modelling study. The Lancet Regional Health – Southeast Asia, 15:100209. https://doi.org/10.1016/j.lansea.2023.100209"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{ramadona2023denguecluster,&#10;  title={Predicting the dengue cluster outbreak dynamics in Yogyakarta, Indonesia: a modelling study},&#10;  author={Ramadona, Aditya Lia and Tozan, Yesim and Wallin, Jonas and Lazuardi, Lutfan and others},&#10;  journal={The Lancet Regional Health -- Southeast Asia},&#10;  volume={15},&#10;  pages={100209},&#10;  year={2023},&#10;  doi={10.1016/j.lansea.2023.100209}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 5 (2022) -->
+          <article class="pub-card" data-tags="covid-mobility">
+            <div class="pub-top">
+              <span class="badge badge--year">2022</span>
+              <span class="badge badge--co">Co-Author</span>
+              <span class="badge badge--topic">COVID-19 &amp; Mobility</span>
+            </div>
+            <h3 class="pub-title">Modeling social interaction and metapopulation mobility of the COVID-19 pandemic in main cities of highly populated Java Island, Indonesia: An agent-based modeling approach</h3>
+            <p class="pub-authors">Ahmad RA, Imron MA, <strong>Ramadona AL</strong>, et al.</p>
+            <p class="pub-venue"><em>Frontiers in Ecology and Evolution</em>, 10:958651.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.3389/fevo.2022.958651" target="_blank" rel="noopener noreferrer">DOI: 10.3389/fevo.2022.958651</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Ahmad RA, Imron MA, Ramadona AL, et al. (2022). Modeling social interaction and metapopulation mobility of the COVID-19 pandemic in main cities of highly populated Java Island, Indonesia: An agent-based modeling approach. Frontiers in Ecology and Evolution, 10:958651. https://doi.org/10.3389/fevo.2022.958651"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{ahmad2022javaabm,&#10;  title={Modeling social interaction and metapopulation mobility of the COVID-19 pandemic in main cities of highly populated Java Island, Indonesia: An agent-based modeling approach},&#10;  author={Ahmad, Riris Andono and Imron, Muhammad Ali and Ramadona, Aditya Lia and others},&#10;  journal={Frontiers in Ecology and Evolution},&#10;  volume={10},&#10;  pages={958651},&#10;  year={2022},&#10;  doi={10.3389/fevo.2022.958651}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 6 (2022) -->
+          <article class="pub-card" data-tags="covid-mobility">
+            <div class="pub-top">
+              <span class="badge badge--year">2022</span>
+              <span class="badge badge--co">Co-Author</span>
+              <span class="badge badge--topic">COVID-19 &amp; Mobility</span>
+            </div>
+            <h3 class="pub-title">Community Mobility and COVID-19 Dynamics in Jakarta, Indonesia</h3>
+            <p class="pub-authors">Nanda RO, Nursetyo AA, <strong>Ramadona AL</strong>, Imron MA, Fuad A, Setyawan A, Ahmad RA</p>
+            <p class="pub-venue"><em>International Journal of Environmental Research and Public Health</em>, 19(11):6671.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.3390/ijerph19116671" target="_blank" rel="noopener noreferrer">DOI: 10.3390/ijerph19116671</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Nanda RO, Nursetyo AA, Ramadona AL, Imron MA, Fuad A, Setyawan A, Ahmad RA. (2022). Community Mobility and COVID-19 Dynamics in Jakarta, Indonesia. International Journal of Environmental Research and Public Health, 19(11):6671. https://doi.org/10.3390/ijerph19116671"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{nanda2022jakartamobility,&#10;  title={Community Mobility and COVID-19 Dynamics in Jakarta, Indonesia},&#10;  author={Nanda, R O and Nursetyo, A A and Ramadona, Aditya Lia and Imron, Muhammad Ali and Fuad, Anis and Setyawan, A and Ahmad, Riris Andono},&#10;  journal={International Journal of Environmental Research and Public Health},&#10;  volume={19},&#10;  number={11},&#10;  pages={6671},&#10;  year={2022},&#10;  doi={10.3390/ijerph19116671}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 7 (2019) -->
+          <article class="pub-card" data-tags="climate-dengue covid-mobility">
+            <div class="pub-top">
+              <span class="badge badge--year">2019</span>
+              <span class="badge badge--co">Co-Author</span>
+              <span class="badge badge--topic">Climate, Arbovirus &amp; Mobility</span>
+            </div>
+            <h3 class="pub-title">Using Big Data to Monitor the Introduction and Spread of Chikungunya, Europe, 2017</h3>
+            <p class="pub-authors">Rocklöv J, Tozan Y, <strong>Ramadona A</strong>, Sewe MO, Sudre B, Garrido J, Bellegarde de Saint Lary C, Lohr W, Semenza JC</p>
+            <p class="pub-venue"><em>Emerging Infectious Diseases</em>, 25(6):1041–1049.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.3201/eid2506.180138" target="_blank" rel="noopener noreferrer">DOI: 10.3201/eid2506.180138</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Rocklöv J, Tozan Y, Ramadona A, Sewe MO, Sudre B, Garrido J, Bellegarde de Saint Lary C, Lohr W, Semenza JC. (2019). Using Big Data to Monitor the Introduction and Spread of Chikungunya, Europe, 2017. Emerging Infectious Diseases, 25(6):1041–1049. https://doi.org/10.3201/eid2506.180138"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{rocklov2019chikungunya,&#10;  title={Using Big Data to Monitor the Introduction and Spread of Chikungunya, Europe, 2017},&#10;  author={Rockl{\"o}v, Joacim and Tozan, Yesim and Ramadona, Aditya and Sewe, Maquins Odhiambo and Sudre, Bertrand and Garrido, J and Bellegarde de Saint Lary, C and Lohr, W and Semenza, Jan C},&#10;  journal={Emerging Infectious Diseases},&#10;  volume={25},&#10;  number={6},&#10;  pages={1041--1049},&#10;  year={2019},&#10;  doi={10.3201/eid2506.180138}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 8 (2019) -->
+          <article class="pub-card" data-tags="first-author climate-dengue">
+            <div class="pub-top">
+              <span class="badge badge--year">2019</span>
+              <span class="badge badge--first">First Author</span>
+              <span class="badge badge--topic">Climate &amp; Dengue</span>
+            </div>
+            <h3 class="pub-title">A combination of incidence data and mobility proxies from social media predicts the intra-urban spread of dengue in Yogyakarta, Indonesia</h3>
+            <p class="pub-authors"><strong>Ramadona AL</strong>, Tozan Y, Lazuardi L, Rocklöv J</p>
+            <p class="pub-venue"><em>PLOS Neglected Tropical Diseases</em>, 13(4):e0007298.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.1371/journal.pntd.0007298" target="_blank" rel="noopener noreferrer">DOI: 10.1371/journal.pntd.0007298</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Ramadona AL, Tozan Y, Lazuardi L, Rocklöv J. (2019). A combination of incidence data and mobility proxies from social media predicts the intra-urban spread of dengue in Yogyakarta, Indonesia. PLOS Neglected Tropical Diseases, 13(4):e0007298. https://doi.org/10.1371/journal.pntd.0007298"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{ramadona2019intraurban,&#10;  title={A combination of incidence data and mobility proxies from social media predicts the intra-urban spread of dengue in Yogyakarta, Indonesia},&#10;  author={Ramadona, Aditya Lia and Tozan, Yesim and Lazuardi, Lutfan and Rockl{\"o}v, Joacim},&#10;  journal={PLOS Neglected Tropical Diseases},&#10;  volume={13},&#10;  number={4},&#10;  pages={e0007298},&#10;  year={2019},&#10;  doi={10.1371/journal.pntd.0007298}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 9 (2016) -->
+          <article class="pub-card" data-tags="first-author climate-dengue">
+            <div class="pub-top">
+              <span class="badge badge--year">2016</span>
+              <span class="badge badge--first">First Author</span>
+              <span class="badge badge--topic">Climate &amp; Dengue</span>
+            </div>
+            <h3 class="pub-title">Prediction of Dengue Outbreaks Based on Disease Surveillance and Meteorological Data</h3>
+            <p class="pub-authors"><strong>Ramadona AL</strong>, Lazuardi L, Hii YL, Holmner Å, Kusnanto H, Rocklöv J</p>
+            <p class="pub-venue"><em>PLOS ONE</em>, 11(3):e0152688.</p>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://doi.org/10.1371/journal.pone.0152688" target="_blank" rel="noopener noreferrer">DOI: 10.1371/journal.pone.0152688</a>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-citation="Ramadona AL, Lazuardi L, Hii YL, Holmner Å, Kusnanto H, Rocklöv J. (2016). Prediction of Dengue Outbreaks Based on Disease Surveillance and Meteorological Data. PLOS ONE, 11(3):e0152688. https://doi.org/10.1371/journal.pone.0152688"
+              >Copy Citation</button>
+              <button
+                class="action-btn"
+                type="button"
+                data-copy-bibtex="@article{ramadona2016dengueprediction,&#10;  title={Prediction of Dengue Outbreaks Based on Disease Surveillance and Meteorological Data},&#10;  author={Ramadona, Aditya Lia and Lazuardi, Lutfan and Hii, Yien Ling and Holmner, {\AA}sa and Kusnanto, Hari and Rockl{\"o}v, Joacim},&#10;  journal={PLOS ONE},&#10;  volume={11},&#10;  number={3},&#10;  pages={e0152688},&#10;  year={2016},&#10;  doi={10.1371/journal.pone.0152688}&#10;}"
+              >Copy BibTeX</button>
+            </div>
+          </article>
+        </div>
+
+        <div id="pub-empty" class="pub-empty" hidden>
+          No publications matched your current filter and search terms.
+        </div>
+
+        <div class="pub-footer-note">
+          <span>
+            For the complete record of <strong>23+ peer-reviewed journal articles</strong> (including national and regional public health publications), view the full indices:
           </span>
-          <ul class="weather__next">
-            <li class="weather__next__item">
-              <span>Mon</span>
-              <img class="weather__next__image" src="images/sunny.png" alt="icon of a sunny day">
-              <span>13 &deg;C</span>
-            </li><li class="weather__next__item">
-              <span>Tues</span>
-              <img class="weather__next__image" src="images/cloudy.png" alt="icon of a cloudy day">
-              <span>13 &deg;C</span>
-            </li><li class="weather__next__item">
-              <span>Wed</span>
-              <img class="weather__next__image" src="images/cloudy.png" alt="icon of a cloudy day">
-              <span>13 &deg;C</span>
-            </li><li class="weather__next__item">
-              <span>Thu</span>
-              <img class="weather__next__image" src="images/rain.png" alt="icon of a rainy day">
-              <span>13 &deg;C</span>
-            </li><li class="weather__next__item">
-              <span>Fri</span>
-              <img class="weather__next__image" src="images/sunny.png" alt="icon of a sunny day">
-              <span>13 &deg;C</span>
-            </li>
-          </ul>
-        </section>
+          <div class="profile-links">
+            <a class="action-btn" href="https://scholar.google.com/citations?user=ss5GLawAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a class="action-btn" href="https://orcid.org/0000-0003-0968-988X" target="_blank" rel="noopener noreferrer">ORCID</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <section class="news recent-news">
-          <h2 class="news__title">Latest projects <a href="#" class="news__more">+ more</a></h2>
-          <ul>
-            <li class="snippet">
-              <h3 class="snippet__title"><a href="#">Developing and validating a dynamic model of dengue transmission with application to early warnings and climate change projections</a></h3>
-              <div class="snippet__thumbnail">
-                <img src='images/grey_small.jpg' alt="grey_small_alt">
-              </div>
-              <p class="snippet__description">The aim of the project is to describe and estimate the epidemic risks of an area, with a focus on Yogyakarta, Indonesia region, that can support stakeholders to mitigate the risk of dengue. Specifically, it aims at developing a climate, weather, land use, and human mobility driven model for dengue that can run on a local and regional scale...
-              </p>
-            </li>
-            <li class="snippet">
-              <div class="snippet__thumbnail">
-                <img src='images/grey_small.jpg' alt="grey_small_alt">
-              </div>
-              <h3 class="snippet__title"><a href="#">Mobility-weighted dengue incidence predicts intra-urban outbreak risk</a></h3>
-              <p class="snippet__description">Only a very few studies have investigated the potential of using dynamic geotagged social media data for predicting the patterns of spatiotemporal spread of vector-borne diseases. We herein demonstrated the role of human movement in the intra-urban spread of a dengue outbreak by weighting local cluster data to mobility proxies from Twitter...
-              </p>
-            </li>
-            <li class="snippet">
-              <div class="snippet__thumbnail">
-                <img src='images/grey_small.jpg' alt="grey_small_alt">
-              </div>
-              <h3 class="snippet__title"><a href="#">Monitoring introduction and spread of chikungunya in the age of big data</a></h3>
-              <p class="snippet__description">We illustrate how big data can be used to assess risk of virus importation with air passenger volume from regions with current chikungunya transmission; risk of dispersion with quasi real-time, individual-level Twitter mobility data; and risk of onward transmission with estimates of seasonal vectorial capacity of Ae. albopictus to transmit chikungunya virus...
-              </p>
-            </li>
-          </ul>
-        </section>
-      </section>
-      <footer>
-        <ul>
-          <li><a href="#">Contact me</a></li>
-          <li><a href="https://twitter.com/alramadona">Follow me on Twitter</a></li>
-          <li><a href="#">RSS</a></li>
-        </ul>
-      </footer>
-    </main>
-    <script>
-      /*
-       * Open the drawer when the menu ison is clicked.
-       */
-      var menu = document.querySelector('#menu');
-      var main = document.querySelector('main');
-      var drawer = document.querySelector('.nav');
+    <!-- 4. Research Grants & Policy Advisory -->
+    <section id="grants-policy" class="section section--tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">03 · Grants, Policy &amp; Dialogue</span>
+          <h2 class="section-title">Research Grants &amp; Policy Advisory</h2>
+          <p class="section-lead">
+            Selected international and national research grants (24 projects, 9 as Principal Investigator), public-sector policy advisory, and invited talks.
+          </p>
+        </div>
 
-      menu.addEventListener('click', function(e) {
-        drawer.classList.toggle('open');
-        e.stopPropagation();
-      });
-      main.addEventListener('click', function() {
-        drawer.classList.remove('open');
-      });
+        <div class="grid-2">
+          <div>
+            <h3 class="subhead">Highlighted Research Grants</h3>
+            <ul class="grant-list">
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2026</span>
+                  <span class="badge badge--co">Team Member</span>
+                </div>
+                <p class="grant-title">SHIELD: Scaling Health Interventions for Effective Long-term Dengue control — Implementation and policy research for scaling up Wolbachia in Indonesia</p>
+                <p class="grant-funder">Medical Research Council – UKRI</p>
+              </li>
 
-    </script>
-  </body>
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2026</span>
+                  <span class="badge badge--pi">Principal Investigator</span>
+                </div>
+                <p class="grant-title">Pengembangan Excess Heat Factor (EHF) sebagai Indeks Panas Lokal dan Prediktor Risiko Kesehatan Kardiometabolik Berbasis HDSS Sleman</p>
+                <p class="grant-funder">FK-KMK Universitas Gadjah Mada</p>
+              </li>
+
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2025</span>
+                  <span class="badge badge--pi">Principal Investigator</span>
+                </div>
+                <p class="grant-title">Designing Inclusive Early Warning Systems for Dengue Control: A Study on Barriers to Comprehension and Participation in Indonesia</p>
+                <p class="grant-funder">CAFÉ Research Coordinating Center (Boston University SPH &amp; Harvard T.H. Chan SPH)</p>
+              </li>
+
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2024</span>
+                  <span class="badge badge--co">Team Member</span>
+                </div>
+                <p class="grant-title">Enhancing Global Preparedness: Challenges and Recommendations for Infectious Disease Surveillance and Early Warning Systems</p>
+                <p class="grant-funder">The Fields Institute, University of Toronto</p>
+              </li>
+
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2023–2024</span>
+                  <span class="badge badge--pi">Principal Investigator</span>
+                </div>
+                <p class="grant-title">PRECISE-DB: Climate-Based Dengue Early Warning System &amp; Risk Communication for Last-Mile Communities in Yogyakarta</p>
+                <p class="grant-funder">Universitas Gadjah Mada / FK-KMK UGM</p>
+              </li>
+
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2022–2023</span>
+                  <span class="badge badge--co">Team Member</span>
+                </div>
+                <p class="grant-title">Improving Public Acceptance of COVID-19 Vaccine in Yogyakarta, Indonesia</p>
+                <p class="grant-funder">USAID</p>
+              </li>
+
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2019</span>
+                  <span class="badge badge--co">Team Member</span>
+                </div>
+                <p class="grant-title">Using Big Data to Monitor the Introduction and Spread of Chikungunya, Europe, 2017</p>
+                <p class="grant-funder">European Centre for Disease Prevention and Control (ECDC)</p>
+              </li>
+
+              <li class="grant-item">
+                <div class="grant-top">
+                  <span class="badge badge--year">2017</span>
+                  <span class="badge badge--pi">Principal Investigator</span>
+                </div>
+                <p class="grant-title">Early Warning and Outbreak Response System for Dengue Outbreaks</p>
+                <p class="grant-funder">WHO-TDR</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="stack-col">
+            <div class="card">
+              <h3 class="subhead">Policy &amp; Public-Sector Advisory</h3>
+              <ul class="clean-list">
+                <li>
+                  <span class="book-year">2026</span>
+                  <strong>Rencana Aksi Nasional Zero Dengue Death</strong> — Ministry of Health RI &amp; WHO Indonesia.
+                </li>
+                <li>
+                  <span class="book-year">2025</span>
+                  <strong>Rencana Aksi Daerah Adaptasi Perubahan Iklim (RAD-API)</strong> — City Government of Balikpapan.
+                </li>
+                <li>
+                  <span class="book-year">2022</span>
+                  <strong>Kajian Perubahan Iklim dan Dengue di Indonesia</strong> &amp; <strong>Rekomendasi Kebijakan Kesehatan Terkait Telemedicine</strong> — Ministry of Health RI.
+                </li>
+                <li>
+                  <strong>Environmental &amp; Public Health Assessment</strong> — Certified AMDAL / Environmental Health specialist; Technical Reviewer / Public Health Expert (<em>Tenaga Ahli Kesehatan Masyarakat / ADKL</em>) for Environmental Feasibility Assessments (Tim Uji Kelayakan / TUK).
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3 class="subhead">Selected Invited &amp; Conference Talks</h3>
+              <ul class="clean-list">
+                <li>
+                  <span class="book-year">2026</span>
+                  <strong>Wellcome Genome Campus</strong>, United Kingdom — Invited talk on climate–health modeling and early warning systems.
+                </li>
+                <li>
+                  <span class="book-year">2025</span>
+                  <strong>14th UGM Public Health Symposium</strong>, Yogyakarta, Indonesia.
+                </li>
+                <li>
+                  <span class="book-year">2024</span>
+                  <strong>CAFÉ Climate and Health Conference</strong> &amp; <strong>2024 International Conference on Sustainable Development</strong>.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Open-Source Code & Teaching -->
+    <section id="code-teaching" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">04 · Open Science &amp; Education</span>
+          <h2 class="section-title">Open-Source Code, Books &amp; Teaching</h2>
+          <p class="section-lead">
+            Reproducible epidemiological codebases, automated climate-health data pipelines, open course materials, and published books.
+          </p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-group" role="group" aria-label="Filter repositories by language">
+            <button class="filter-pill is-active" type="button" data-repo-filter="all" aria-pressed="true">All (7)</button>
+            <button class="filter-pill" type="button" data-repo-filter="python" aria-pressed="false">Python (1)</button>
+            <button class="filter-pill" type="button" data-repo-filter="r" aria-pressed="false">R (6)</button>
+          </div>
+          <p id="repo-count" class="results-meta" style="margin:0;" aria-live="polite">Showing 7 of 7 original public repositories</p>
+        </div>
+
+        <div class="repo-grid">
+          <article class="repo-card" data-lang="python">
+            <div>
+              <div class="repo-head">
+                <h3 class="repo-name"><a href="https://github.com/alramadona/bmkg-daily-pipeline" target="_blank" rel="noopener noreferrer">bmkg-daily-pipeline</a></h3>
+                <span class="lang-badge"><span class="lang-dot lang-dot--python" aria-hidden="true"></span>Python</span>
+              </div>
+              <p class="repo-desc">
+                Automated daily GitHub Actions pipeline fetching official BMKG open-API weather (<code>adm4</code>) and PM2.5 data into tidy CSVs across 6 Indonesian cities (77 subdistricts, 495 urban villages).
+              </p>
+            </div>
+            <div class="repo-foot">
+              <span>Updated Dec 2026</span>
+              <a href="https://github.com/alramadona/bmkg-daily-pipeline" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="repo-card" data-lang="r">
+            <div>
+              <div class="repo-head">
+                <h3 class="repo-name"><a href="https://github.com/alramadona/supdatviz" target="_blank" rel="noopener noreferrer">supdatviz</a></h3>
+                <span class="lang-badge"><span class="lang-dot lang-dot--r" aria-hidden="true"></span>R</span>
+              </div>
+              <p class="repo-desc">
+                Health Data Visualization and Environmental Analysis (GPS, GIS, Geospatial Health) course materials at FK-KMK Universitas Gadjah Mada.
+              </p>
+            </div>
+            <div class="repo-foot">
+              <span>Updated Feb 2025</span>
+              <a href="https://github.com/alramadona/supdatviz" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="repo-card" data-lang="r">
+            <div>
+              <div class="repo-head">
+                <h3 class="repo-name"><a href="https://github.com/alramadona/DM-temp" target="_blank" rel="noopener noreferrer">DM-temp</a></h3>
+                <span class="lang-badge"><span class="lang-dot lang-dot--r" aria-hidden="true"></span>R</span>
+              </div>
+              <p class="repo-desc">
+                Analysis code for ambient temperature effects on diabetes healthcare visits in Yogyakarta using Indonesian National Health Insurance (JKN) data.
+              </p>
+            </div>
+            <div class="repo-foot">
+              <span>Updated Oct 2024</span>
+              <a href="https://github.com/alramadona/DM-temp" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="repo-card" data-lang="r">
+            <div>
+              <div class="repo-head">
+                <h3 class="repo-name"><a href="https://github.com/alramadona/IKMw" target="_blank" rel="noopener noreferrer">IKMw</a></h3>
+                <span class="lang-badge"><span class="lang-dot lang-dot--r" aria-hidden="true"></span>R</span>
+              </div>
+              <p class="repo-desc">
+                Routine health data processing, analysis, visualization, and geospatial health training materials developed with Kemenkes RI &amp; FK-KMK UGM.
+              </p>
+            </div>
+            <div class="repo-foot">
+              <span>Updated Apr 2023</span>
+              <a href="https://github.com/alramadona/IKMw" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="repo-card" data-lang="r">
+            <div>
+              <div class="repo-head">
+                <h3 class="repo-name"><a href="https://github.com/alramadona/BDA-DSS" target="_blank" rel="noopener noreferrer">BDA-DSS</a></h3>
+                <span class="lang-badge"><span class="lang-dot lang-dot--r" aria-hidden="true"></span>R</span>
+              </div>
+              <p class="repo-desc">
+                Course repository for Big Data Analytics and Decision Support Systems (<em>Analisis Data Besar dan Sistem Pendukung Keputusan</em>).
+              </p>
+            </div>
+            <div class="repo-foot">
+              <span>Updated Dec 2021</span>
+              <a href="https://github.com/alramadona/BDA-DSS" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="repo-card" data-lang="r">
+            <div>
+              <div class="repo-head">
+                <h3 class="repo-name"><a href="https://github.com/alramadona/socMed-spreaDen" target="_blank" rel="noopener noreferrer">socMed-spreaDen</a></h3>
+                <span class="lang-badge"><span class="lang-dot lang-dot--r" aria-hidden="true"></span>R</span>
+              </div>
+              <p class="repo-desc">
+                Reproducible code and data for <em>PLOS NTD</em> (2019): intra-urban dengue spread prediction using incidence data and social-media mobility proxies.
+              </p>
+            </div>
+            <div class="repo-foot">
+              <span>Published Apr 2019</span>
+              <a href="https://github.com/alramadona/socMed-spreaDen" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="repo-card" data-lang="r">
+            <div>
+              <div class="repo-head">
+                <h3 class="repo-name"><a href="https://github.com/alramadona/yews4denv" target="_blank" rel="noopener noreferrer">yews4denv</a></h3>
+                <span class="lang-badge"><span class="lang-dot lang-dot--r" aria-hidden="true"></span>R</span>
+              </div>
+              <p class="repo-desc">
+                Reproducible code and data for <em>PLOS ONE</em> (2016): dengue outbreak prediction from disease surveillance and meteorological data.
+              </p>
+            </div>
+            <div class="repo-foot">
+              <span>Published Feb 2019</span>
+              <a href="https://github.com/alramadona/yews4denv" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="books-teaching-grid">
+          <div class="card">
+            <h3 class="subhead">Books (2009–2025)</h3>
+            <ul class="clean-list">
+              <li>
+                <span class="book-year">2025</span>
+                <strong>Dengue: Berbagai Aspek dan Solusinya</strong> — Pusat Kedokteran Tropis, FK-KMK UGM.
+              </li>
+              <li>
+                <span class="book-year">2024</span>
+                <strong>Dinamika Penyakit Tular Vektor Nyamuk di Indonesia</strong> — Penerbit BRIN.
+              </li>
+              <li>
+                <span class="book-year">2021</span>
+                <strong>Spatiotemporal prediction of arbovirus outbreak risk: the role of weather and population mobility</strong> — Umeå University.
+              </li>
+              <li>
+                <span class="book-year">2011</span>
+                <strong>Open Source GIS: Aplikasi Quantum GIS untuk Sistem Informasi Lingkungan</strong> — BPFE Yogyakarta.
+              </li>
+              <li>
+                <span class="book-year">2011</span>
+                <strong>Membangun Kembali Kota secara Berkelanjutan</strong> — BPFE Yogyakarta.
+              </li>
+              <li>
+                <span class="book-year">2009</span>
+                <strong>Teknologi Informasi Kesehatan</strong> — Nuha Medika.
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="subhead">Teaching at FK-KMK UGM</h3>
+            <p class="card-body" style="margin-bottom: 1rem;">
+              Postgraduate and undergraduate courses emphasizing reproducible workflows, open-source analytics, and spatial thinking in public health:
+            </p>
+            <ul class="clean-list">
+              <li><strong>Health Data Science</strong> — Reproducible epidemiological data pipelines and applied analytics.</li>
+              <li><strong>Spatiotemporal &amp; Geospatial Health Analysis (GPS/GIS)</strong> — Environmental exposure mapping and spatial risk modeling.</li>
+              <li><strong>Big Data Analytics &amp; Decision Support Systems</strong> — Applied health decision-support workflows (<code>BDA-DSS</code>).</li>
+              <li><strong>Health Data Visualization</strong> — Communicating routine surveillance and environmental health insights (<code>supdatviz</code>, <code>IKMw</code>).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact & Academic Profiles -->
+    <section id="contact" class="section section--tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">05 · Correspondence</span>
+          <h2 class="section-title">Contact &amp; Academic Profiles</h2>
+          <p class="section-lead">
+            For research collaboration, academic supervision, peer review, or public-sector policy dialogue, please reach out via institutional email.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3 class="subhead">Institutional Contact</h3>
+            <div class="email-box">
+              <a class="email-code" href="mailto:alramadona@ugm.ac.id">alramadona@ugm.ac.id</a>
+              <button
+                id="copy-email-btn"
+                class="btn btn--secondary"
+                type="button"
+                data-email="alramadona@ugm.ac.id"
+              >Copy Email</button>
+            </div>
+            <address class="address-block">
+              <strong>Department of Health Behaviour, Environment, and Social Medicine (HBES)</strong><br>
+              Faculty of Medicine, Public Health, and Nursing (FK-KMK)<br>
+              Universitas Gadjah Mada<br>
+              Gedung S2 IKM Lt. 3, Jl. Farmako, Sekip Utara<br>
+              Yogyakarta 55281, Indonesia
+            </address>
+          </div>
+
+          <div class="card">
+            <h3 class="subhead">Verified Academic Profiles</h3>
+            <div class="profiles-grid">
+              <a class="profile-card-link" href="https://scholar.google.com/citations?user=ss5GLawAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+                <span>Google Scholar</span><span aria-hidden="true">↗</span>
+              </a>
+              <a class="profile-card-link" href="https://orcid.org/0000-0003-0968-988X" target="_blank" rel="noopener noreferrer">
+                <span>ORCID</span><span aria-hidden="true">↗</span>
+              </a>
+              <a class="profile-card-link" href="https://acadstaff.ugm.ac.id/alramadona" target="_blank" rel="noopener noreferrer">
+                <span>UGM Acadstaff</span><span aria-hidden="true">↗</span>
+              </a>
+              <a class="profile-card-link" href="https://hbes.fkkmk.ugm.ac.id/tentang-kami/dosen-dan-staf/aditya-lia-ramadona-phd/" target="_blank" rel="noopener noreferrer">
+                <span>HBES FK-KMK UGM</span><span aria-hidden="true">↗</span>
+              </a>
+              <a class="profile-card-link" href="https://sinta.kemdiktisaintek.go.id/authors/profile/6081317" target="_blank" rel="noopener noreferrer">
+                <span>SINTA</span><span aria-hidden="true">↗</span>
+              </a>
+              <a class="profile-card-link" href="https://github.com/alramadona" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span><span aria-hidden="true">↗</span>
+              </a>
+              <a class="profile-card-link" href="https://x.com/alramadona" target="_blank" rel="noopener noreferrer">
+                <span>X (Twitter)</span><span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">
+        © <span id="copyright-year">2026</span> Aditya Lia Ramadona, Ph.D. · Licensed under
+        <a href="https://github.com/alramadona/alramadona.github.io/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">GNU GPL-3.0</a>
+        · Last updated Dec 2026.
+      </p>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="https://github.com/alramadona/alramadona.github.io" target="_blank" rel="noopener noreferrer">Source</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/app.js" defer></script>
+</body>
 </html>
