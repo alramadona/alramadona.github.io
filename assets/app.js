@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Aditya Lia Ramadona, Ph.D. — Academic Website Interactions (2026)
+   Aditya Lia Ramadona, Ph.D. — Academic Website Interactions (2027)
    Vanilla JS · Theme Toggle · Mobile Nav · Scroll-Spy · Pub/Repo Filters · Copy
    ========================================================================== */
 
@@ -275,7 +275,7 @@
 
     if (repoCountEl) {
       repoCountEl.textContent =
-        "Showing " + visibleCount + " of " + repoCards.length + " original public repositories";
+        "Showing " + visibleCount + " of " + repoCards.length + " public repositories";
     }
   }
 
@@ -307,6 +307,6 @@
   const yearEl = document.getElementById("copyright-year");
   if (yearEl) {
     const currentYear = new Date().getFullYear();
-    yearEl.textContent = currentYear >= 2026 ? String(currentYear) : "2026";
+    yearEl.textContent = currentYear >= 2027 ? String(currentYear) : "2027";
   }
 })();
